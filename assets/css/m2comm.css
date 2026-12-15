@@ -71,7 +71,7 @@ div.wingBnr li.scroll {display: none;}
 .main div.wingBnr li:nth-child(4) a {background-image: url("../image/goTop.png");}
 .main div.wingBnr li.scroll {display: block;padding: 30px 15px 0;}
 
-div#main01 {background-image: url("../image/mainBg_01.jpg");}
+div#main01 {background-color: #1f3047;background-image: url("../image/mainBg_01.jpg");}
 div#main01 ul {width: 415px;height: 165px;margin: 80px auto 0;}
 div#main01 li {float: right;}
 div#main01 li:first-child {float: left;}
